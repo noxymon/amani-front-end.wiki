@@ -1,8 +1,8 @@
-# Apa itu AMANI ?
+## Apa Itu AMANI ?
 
 AMANI adalah online learning platform yang bersifat open source. Project AMANI dibuat guna mendukung proses pembelajaran yang inclusive dan dapat dinikmati oleh semua orang
 
-# Komponen Platform AMANI
+## Komponen Platform AMANI
 
 Platform AMANI, terdiri dari 2 komponen :
 * [front end](https://github.com/noxymon/amani-front-end)
