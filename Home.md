@@ -1,4 +1,4 @@
-![](https://lh3.googleusercontent.com/bQ93vQ1fwtg1gfePsLBh4bpAZ54WQQEySgEa3ufUDyT75XtGh4NQZfMpYeMIRnH973dIUXagjMvtspN5lcoIrx3a5ViKjqtVC9cyNNhotkn-1IRBAR-ErhLHLqIt9zs-bzKaS8uxPw=w2400https://lh3.googleusercontent.com/bQ93vQ1fwtg1gfePsLBh4bpAZ54WQQEySgEa3ufUDyT75XtGh4NQZfMpYeMIRnH973dIUXagjMvtspN5lcoIrx3a5ViKjqtVC9cyNNhotkn-1IRBAR-ErhLHLqIt9zs-bzKaS8uxPw=w2400)
+<a><img src="https://lh3.googleusercontent.com/bQ93vQ1fwtg1gfePsLBh4bpAZ54WQQEySgEa3ufUDyT75XtGh4NQZfMpYeMIRnH973dIUXagjMvtspN5lcoIrx3a5ViKjqtVC9cyNNhotkn-1IRBAR-ErhLHLqIt9zs-bzKaS8uxPw=w600-h315-p-k" /></a>
 
 ## Apa Itu AMANI ?
 
